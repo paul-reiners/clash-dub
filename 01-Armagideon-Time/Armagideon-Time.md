@@ -1,3 +1,8 @@
+---
+colorlinks: true
+urlcolor: blue
+---
+
 # Armagideon Time
 
 * Recording title: Armagideon Time
@@ -13,7 +18,13 @@
     * Second engineer: Jerry Green
     * Mastering: Tim Young and The Clash (2013 edition)
 
-## Time line 
+## Reference recordings
+
+* [Studio version](https://music.amazon.com/tracks/B00EYPMWH6/?ref=dm_sh_lhRYnkyR3szlxX5a1vEcjntlf)
+* [Studio version video](https://youtu.be/PdRL6qH3YRM?si=8hnxueSDy3ZgMwb2) 
+* [London 79 live video](https://youtu.be/ga4wASz39Fc?si=BI3HQj2MKI-ELx90)
+* [C3/8/1980 - Capitol Theatre live video](https://youtu.be/an07luxpiXY?si=JBosMH-rz4BRxPDD)
+* [Fan-made video for “Armagideon Time (Live in 1980) from From Here to Eternity”](https://youtu.be/1uXRyFo7yPk?si=5mloH3hYbwn9nG7Y)
 
 ## Timeline
 
@@ -26,14 +37,13 @@
 | 0:51  | Interlude           | 1      |              |
 | 1:03  | Verse               | 2      |              |
 | 1:13  | Refrain             | 2      |              |
-| 1:26  | Vocal Ad-lib        | 1      |              |
-| 1:32  | Interlude           | 2      |              |
-| 2:00  | Vocal Ad-lib        | 2      |              |
-| 2:13  | Verse               | 3      |              |
+| 1:26  | Interlude           | 2      |              |
 | 2:32  | Refrain             | 3      |              |
-| 2:44  | Vocal Ad-lib        | 3      |              |
 | 2:59  | Spoken Interruption |        |              |
-| 3:08  | Verse               | 4      |              |
+| 3:08  | Verse               | 3      |              |
 | 3:31  | Refrain             | 4      |              |
-| 3:43  | Outro               |        |              |
 | 3:53  | End                 |        |              |
+
+## References
+
+* [Certain Songs #225: The Clash – “Armagideon Time” by Jim Connelly](https://medialoper.com/certain-songs-225-the-clash-armagideon-time/)
