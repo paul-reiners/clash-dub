@@ -1,6 +1,11 @@
 01-Armagideon-Time/Armagideon-Time.pdf
 clash-dub.sublime-project
 clash-dub.sublime-workspace
+01-Armagideon-Time/Armagideon-Time-timeline-preview.png
+01-Armagideon-Time/Armagideon-Time-timeline-preview.svg
+01-Armagideon-Time/Armagideon-Time-timeline.png
+01-Armagideon-Time/Armagideon-Time-timeline.svg
+scripts/timeline_backup.py
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
