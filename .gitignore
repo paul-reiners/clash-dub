@@ -6,6 +6,10 @@ clash-dub.sublime-workspace
 01-Armagideon-Time/Armagideon-Time-timeline.png
 01-Armagideon-Time/Armagideon-Time-timeline.svg
 scripts/timeline_backup.py
+*/.DS_Store
+.DS_Store
+LondonCallingSingle.jpeg
+audio/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
