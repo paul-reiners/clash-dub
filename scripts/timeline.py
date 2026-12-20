@@ -10,6 +10,8 @@ p=argparse.ArgumentParser(description=__doc__)
 p.add_argument('songs',type=Path,nargs='+',help='Markdown files in top-to-bottom order')
 p.add_argument('--preview',action='store_true',help='Mark as sample and allow runtime mismatch')
 p.add_argument('-o','--output',help='Output path without extension')
+p.add_argument('--validate-only', action='store_true',
+               help='Validate inputs without generating graphics')
 a=p.parse_args()
 colors=dict(intro='#72549c',verse='#185f96',chorus='#b2393d',bridge='#916000',
             instrumental='#15705a',breakdown='#af4b16',outro='#66534a',dub='#226778')
@@ -22,10 +24,13 @@ def read(f):
     title=re.search(r'^#\s+(.+)',body,re.M)
     rows=[]
     active=False
+    has_number=False
     for line in body.splitlines():
         cells=[x.strip() for x in re.split(r'(?<!\\)\|',line.strip().strip('|'))]
         if not active:
-            active=[x.lower() for x in cells[:3]]==['start','section','number']
+            active=[x.lower() for x in cells[:2]]==['start','section']
+            if active:
+                has_number=len(cells)>2 and cells[2].lower()=='number'
             continue
         if re.fullmatch('[-: ]+',cells[0]): continue
         if len(cells)<3: break
@@ -33,11 +38,11 @@ def read(f):
         key=cells[1].lower()
         if not key or (not rows and t!=0) or (rows and t<=rows[-1][0]):
             raise ValueError('Use named sections starting at 0:00 with increasing times.')
-        rows.append((t,key,' '.join(cells[1:3]).strip(),cells[0]))
+        rows.append((t,key,' '.join(cells[1:3] if has_number else cells[1:2]).strip(),cells[0]))
         if key=='end': break
     if len(rows)<2 or rows[-1][1]!='end': raise ValueError('Expected Start, Section, Number table ending with End.')
     dur=re.search(r'Running time:\s*([^\n]+)',body,re.I)
-    if dur and abs(clock(dur[1].strip())-rows[-1][0])>0.001:
+    if dur and abs(clock(dur[1].split('(', 1)[0].strip())-rows[-1][0])>0.001:
         msg=f'End {rows[-1][3]} differs from running time {dur[1].strip()}.'
         if not a.preview: raise ValueError(msg+' Check your timings or use --preview.')
         print(msg)
@@ -46,6 +51,11 @@ tracks=[]
 for f in a.songs:
     try: tracks.append(read(f))
     except (OSError,ValueError) as e: p.error(f'{f}: {e}')
+if a.validate_only:
+    for title, rows in tracks:
+        print(f'{title}: {len(rows)-1} sections; duration {rows[-1][3]}')
+    raise SystemExit(0)
+
 end=max(r[-1][0] for _,r in tracks)
 step=next((v for v in (5,10,15,20,30,45,60,90,120,180,300) if end/v<=11),600)
 W=1080
@@ -54,6 +64,28 @@ colors.update({'vocal intro':'#514982','refrain':'#b5373c','interlude':'#146856'
 codes={'intro':'In','vocal intro':'VI','verse':'V','refrain':'R','interlude':'I',
        'vocal ad-lib':'A','spoken interruption':'S','outro':'Out','chorus':'C',
        'instrumental':'Inst','dub':'D','bridge':'B','breakdown':'Br'}
+colors.update({
+    'main groove': '#226778',
+    'main groove continued': '#226778',
+    'breakdown continued': '#af4b16',
+    'build-up': '#916000',
+    'pickup': '#424858',
+    'return of groove': '#226778',
+    'vocal improvisation': '#955208',
+    'fade-out': '#66534a',
+})
+
+codes.update({
+    'main groove': 'G',
+    'main groove continued': 'G+',
+    'breakdown continued': 'Br+',
+    'build-up': 'Bu',
+    'pickup': 'P',
+    'return of groove': 'RG',
+    'vocal improvisation': 'Imp',
+    'fade-out': 'F',
+})
+
 keys=list(dict.fromkeys(k for _,rows in tracks for _,k,_,_ in rows[:-1]))
 for i,k in enumerate(keys):
     codes.setdefault(k,'X'+str(i+1))
@@ -85,6 +117,10 @@ for i,(title,rows) in enumerate(tracks):
         width=X(following[0])-x
         ax.add_patch(Rectangle((x,y+24),width,55,fc=colors.get(k,'#465367'),lw=0))
         ax.plot([x,x],[y+24,y+79],color='white',lw=.7)
+        if k == 'pickup' and width < 24:
+            ax.plot(x, y+24, marker='v', markersize=6,
+                    color=colors[k], zorder=5)
+
         short=codes[k]+s[len(k):].strip()
         level=j%2
         if width>=24:

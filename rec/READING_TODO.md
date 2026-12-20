@@ -1,6 +1,6 @@
 # Clash Dub Mixes — reading TODOs
 
-Companion to [LISTENING_TODO.md](LISTENING_TODO.md).
+Companion to [LISTENING_TODO.md](../LISTENING_TODO.md).
 
 Reading is for downtime after the day's analytical listening pass. There is no deadline, no required note-taking, and no requirement to read these books in order. Check off a title when finished.
 

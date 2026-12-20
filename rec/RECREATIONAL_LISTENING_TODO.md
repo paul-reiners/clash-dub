@@ -5,7 +5,7 @@
 - Listen for pleasure after the day's analytical pass. No timestamping, transcription, or written observations required.
 - Listen to each vocal recording followed by its dub/version when you feel like it. Check off a pair after hearing both; there is no deadline.
 - The list is a listening queue, not an assignment. The order below is a recommendation, not a prerequisite.
-- For formal analysis, see [LISTENING_TODO.md](LISTENING_TODO.md). For downtime reading, see [READING_TODO.md](READING_TODO.md).
+- For formal analysis, see [LISTENING_TODO.md](../LISTENING_TODO.md). For downtime reading, see [READING_TODO.md](READING_TODO.md).
 
 ## Non-Clash listening — first choices
 

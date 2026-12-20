@@ -4,7 +4,7 @@
 
 - **Formal analysis:** Maximum one analytical listening pass through one track per day. Stop when the day's pass is complete. Record uncertainties rather than forcing a conclusion.
 - When doing formal analysis, identify the exact edition being heard separately from the original release.
-- For downtime, see [RECREATIONAL_LISTENING_TODO.md](RECREATIONAL_LISTENING_TODO.md) and [READING_TODO.md](READING_TODO.md).
+- For downtime, see [RECREATIONAL_LISTENING_TODO.md](rec/RECREATIONAL_LISTENING_TODO.md) and [READING_TODO.md](rec/READING_TODO.md).
 
 ## Current formal project
 
@@ -12,7 +12,7 @@
 
 - [x] "Armagideon Time" — initial structural analysis.
 - [x] "Justice Tonight" — first analytical listening pass.
-- [x] "Justice Tonight" — second analytical listening pass completed December 20, 2026. See [Justice-Tonight.md](Justice-Tonight.md) for the consolidated observations.
+- [x] "Justice Tonight" — second analytical listening pass completed December 20, 2026. See [Justice-Tonight.md](01-Armagideon-Time/Justice-Tonight.md) for the consolidated observations.
   - Confirmed on the second pass: at 2:20–2:31, organ stabs are played over delay echoes of an earlier melodic figure.
   - Confirmed at 2:32–2:55: the short stabs accompanying the piano are organ only; a separate skanking guitar part is heard. Both organ stabs and guitar skank subsequently disappear; piano stabs remain.
   - From 2:55 onward the groove continues through the vocal false starts, verse, refrain and improvisation. Drum accents embellish the groove; bell-like sounds occur at approximately 3:52 and 3:58 (source uncertain).
