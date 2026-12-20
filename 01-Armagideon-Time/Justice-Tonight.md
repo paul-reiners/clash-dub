@@ -12,7 +12,7 @@ urlcolor: blue
 * Running time: 4 min 08 sec (verified WAV duration)
 * Status: Second listening pass complete; working draft
 
-The following chronology consolidates Paul's observations from the listening sessions of December 18–20, 2026. Times refer to the 4:08 WAV file. Section labels are provisional descriptions of the mix's large-scale changes, rather than a claim about the underlying song form.
+The following chronology consolidates my observations from the listening sessions of December 18–20, 2026. Times refer to the 4:08 WAV file. Section labels are provisional descriptions of the mix's large-scale changes, rather than a claim about the underlying song form.
 
 ## Timeline
 
