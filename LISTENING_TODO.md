@@ -14,9 +14,10 @@
 
 - [x] "Armagideon Time" — initial structural analysis.
 - [x] "Justice Tonight" — first analytical listening pass.
-- [ ] "Justice Tonight" — finish second listening pass (resume at 2:32–2:55; confirm whether piano stabs continue after organ and guitar disappear).
+- [x] "Justice Tonight" — second analytical listening pass completed December 20, 2026. See [Justice-Tonight.md](Justice-Tonight.md) for the consolidated observations.
   - Confirmed on the second pass: at 2:20–2:31, organ stabs are played over delay echoes of an earlier melodic figure.
-  - Confirmed at 2:32–2:55: the short stabs accompanying the piano are organ only; a separate skanking guitar part is heard. Both organ stabs and guitar skank subsequently disappear.
+  - Confirmed at 2:32–2:55: the short stabs accompanying the piano are organ only; a separate skanking guitar part is heard. Both organ stabs and guitar skank subsequently disappear; piano stabs remain.
+  - From 2:55 onward the groove continues through the vocal false starts, verse, refrain and improvisation. Drum accents embellish the groove; bell-like sounds occur at approximately 3:52 and 3:58 (source uncertain).
 - [ ] "Kick It Over" — first listening pass.
 - [ ] "Kick It Over" — any further passes on separate days, as needed.
 - [ ] Compare the three recordings and their structural timelines.
