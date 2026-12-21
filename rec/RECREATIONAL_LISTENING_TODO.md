@@ -11,7 +11,7 @@
 
 These are especially relevant to the current project. Listen casually to the original and the version in succession.
 
-- [ ] **Willie Williams** — "Armagideon Time (Discomix Vocal)" → "Armagideon Time (Discomix Version)." Direct source-song connection to the Clash. [Soul Jazz / Studio One 12-inch reissue](https://soundsoftheuniverse.com/sjr/product/armagideon-time-discomix-vocal-version).
+- [X] **Willie Williams** — "Armagideon Time (Discomix Vocal)" → "Armagideon Time (Discomix Version)." Direct source-song connection to the Clash. [Soul Jazz / Studio One 12-inch reissue](https://soundsoftheuniverse.com/sjr/product/armagideon-time-discomix-vocal-version).
 - [ ] **Jacob Miller / Augustus Pablo & King Tubby** — "Baby I Love You So" → "King Tubby Meets Rockers Uptown" (also titled "King Tubby Meets the Rockers Uptown"). A classic example of the transformation of a vocal recording through dub mixing. [AllMusic recording notes](https://www.allmusic.com/song/baby-i-love-you-so-mt0026946360).
 - [ ] **Junior Murvin / The Upsetters** — "Police and Thieves" → "Grumblin' Dub" (also "Grumbling Dub"). Another direct connection to a song the Clash covered; both tracks are on the expanded *Police and Thieves* reissue. [2009 reissue listing](https://hardwax.com/05848/junior-murvin/police-and-thieves/).
 - [ ] **Max Romeo / The Upsetters** — "One Step Forward" → "One Step Dub." Lee "Scratch" Perry production; adjacent tracks on *Arkology* (1997). [Arkology track list](https://www.allmusic.com/album/arkology-mw0000023949).
