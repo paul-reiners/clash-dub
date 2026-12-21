@@ -43,7 +43,7 @@ Links marked "watch" lead to video pages. Film information links identify the ti
 
 ## Big Audio Dynamite — Mick Jones, Don Letts, and sampling
 
-- [ ] **Rebel Dread** (2020 festival premiere) — William E. Badgley's documentary on Don Letts. **First choice for the connection between reggae, punk, the Clash, and Big Audio Dynamite.** [Festival description](https://iffr.com/en/iffr/2020/films/rebel-dread) · [Apple TV listing](https://tv.apple.com/us/movie/rebel-dread/umc.cmc.30m1itadu1ont0zxjrfcd6lms).
+- [X] **Rebel Dread** (2020 festival premiere) — William E. Badgley's documentary on Don Letts. **First choice for the connection between reggae, punk, the Clash, and Big Audio Dynamite.** [Festival description](https://iffr.com/en/iffr/2020/films/rebel-dread) · [Apple TV listing](https://tv.apple.com/us/movie/rebel-dread/umc.cmc.30m1itadu1ont0zxjrfcd6lms).
 - [ ] **Don Letts Interview on the Culture Clash of Punk and Reggae and "There and Black Again"** — Berklee Online interview covering his musical career and influences. [Watch](https://www.youtube.com/watch?v=d6kJzyMWrNs).
 - [ ] **Big Audio Dynamite — Mick Jones interview on MTV Europe** (1988). [Watch archival interview](https://www.youtube.com/watch?v=e3L8bL66Xos).
 - [ ] **Big Audio Dynamite — "The Bottom Line"** — Official music video. [Watch](https://www.youtube.com/watch?v=4V5Zoe84BjE).
