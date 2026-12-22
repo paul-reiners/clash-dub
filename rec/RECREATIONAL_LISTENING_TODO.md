@@ -16,7 +16,7 @@ These are especially relevant to the current project. Listen casually to the ori
 - [X] **Junior Murvin / The Upsetters** — "Police and Thieves" → "Grumblin' Dub" (also "Grumbling Dub"). Another direct connection to a song the Clash covered; both tracks are on the expanded *Police and Thieves* reissue. [2009 reissue listing](https://hardwax.com/05848/junior-murvin/police-and-thieves/).
 - [X] **Max Romeo / The Upsetters** — "One Step Forward" → "One Step Dub." Lee "Scratch" Perry production; adjacent tracks on *Arkology* (1997). [Arkology track list](https://www.allmusic.com/album/arkology-mw0000023949).
 - [X] **Burning Spear** — "Marcus Garvey" → "The Ghost." From *Marcus Garvey* (1975) and *Garvey's Ghost* (1976). [Paired album track list](https://open.spotify.com/album/1KmW4xU1t2AmuABTdczYCk).
-- [ ] **Bob Marley & the Wailers** — "Punky Reggae Party (12-inch Version)" → "Punky Reggae Party (12-inch Dub)." Lee Perry production; the Clash connection makes this a particularly natural choice. [Exodus (Deluxe Edition), 2022](https://www.reggaeville.com/artist-details/bob-marley/releases/release/bob-marley-the-wailers-exodus-deluxe-edition/).
+- [X] **Bob Marley & the Wailers** — "Punky Reggae Party (12-inch Version)" → "Punky Reggae Party (12-inch Dub)." Lee Perry production; the Clash connection makes this a particularly natural choice. [Exodus (Deluxe Edition), 2022](https://www.reggaeville.com/artist-details/bob-marley/releases/release/bob-marley-the-wailers-exodus-deluxe-edition/).
 
 ## Non-Clash listening — further exploration
 
