@@ -20,7 +20,12 @@ Links marked "watch" lead to video pages. Film information links identify the ti
 
 ## Reggae — Jamaican music and British sound-system culture
 
-- [ ] **Deep Roots Music** (1983 production; six-part series) — Archival performances, interviews, and visits to Jamaican recording studios, narrated by Mikey Dread. [Series information and video link](https://sonic-street-technologies.com/resources/deep-roots-music-by-howard-johnson-uk-1983-6-x-50/).
+- [ ] **Deep Roots Music** (1983 production; six-part series) — Archival performances, interviews, and visits to Jamaican recording studios, narrated by Mikey Dread. [Series information and video link](https://sonic-street-technologies.com/resources/
+    - [X] Episode 1
+    - [X] Episode 2
+    - [] Episode 3
+    - [] Episode 4: Money In My Pocket
+deep-roots-music-by-howard-johnson-uk-1983-6-x-50/).
 - [ ] **Reggae Britannia** (2011) — BBC documentary on reggae's cultural and musical influence in Britain. Especially relevant to the British background of the Clash. [Programme information](https://jis.gov.jm/reggae-series-on-bbc-television/).
 - [ ] **Sound Business** (1981) — Molly Dineen's documentary about London sound systems, featuring Mikey Dread and others. [BFI film information](https://player.bfi.org.uk/rentals/film/watch-sound-business-1981-online).
 - [ ] **Rocksteady: The Roots of Reggae** (2009) — A documentary about the rocksteady era, with musicians reunited for interviews and performances. [Producer's film page](https://afilmcompany.ch/en/film/rocksteady-the-roots-of-reggae/).
