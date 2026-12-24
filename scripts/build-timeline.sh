@@ -14,6 +14,7 @@ name=$(basename "$1" .md)
 if [ "$#" -eq 1 ]; then
     suffix="timeline"
 else
+    name="Dub-Mixes"
     suffix="comparison"
 fi
 

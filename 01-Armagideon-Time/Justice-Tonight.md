@@ -18,18 +18,12 @@ The following chronology consolidates my observations from the listening session
 
 | Start | Section | Observations |
 |-------|---------|--------------|
-| 0:00 | Intro | Organ with clean, audible echo; Strummer's vocals are reverberant. Bass and drums are withheld. Repetitions accumulate, increasing sonic intensity. |
-| 0:16 | Main groove | Bass and drums enter. The accumulated organ echoes and vocal reverb disappear. Organ is still audible but softer; prominent vocal with selective echo on last syllables. |
-| 0:36 | Main groove continued | Dry bass and drums. Organ alternates between sustained notes and short melodic figures. Vocals generally dry, with increased reverb on some line endings and heavy echo on a nonsense-syllable interjection. |
-| 1:36 | Breakdown | Bass and vocals disappear. Sparse percussion includes dry kick hits and reversed snare hits. Organ initially absent. |
-| 2:00 | Breakdown continued | Melodic organ enters with echo and/or reverb; no vocals. Organ pad at approximately 2:15; echoed piano stabs. |
-| 2:20 | Build-up | Bass returns. Reversed snare continues. New organ stabs are superimposed on the delay echoes of an earlier melodic organ figure. |
-| 2:31 | Pickup | Drum fill leads into the next downbeat. |
-| 2:32 | Return of groove | Conventional dry drums, bass and vocals return, accompanied by piano stabs, organ stabs and a separate guitar skank. Organ echoes dissipate. Organ stabs and guitar skank subsequently disappear while piano stabs continue. |
-| 2:55 | Verse | Two vocal false starts followed by a full verse. Echo returns on vocal phrase endings. The instrumental accompaniment remains unchanged; the mixing manipulation primarily affects the vocals. |
-| 3:18 | Refrain | Refrain returns; the established instrumental groove continues unchanged. |
-| 3:40 | Vocal improvisation | Improvisatory singing and echoed vocal phrases. Accented drum phrases embellish the continuing groove rather than interrupting it. Brief bell-like sounds at approximately 3:52 and 3:58 may be a distinct percussion part, although a treated instrument cannot be ruled out. |
-| 4:02 | Fade-out | Recording fades. |
+| 0:00 | Intro | Organ with audible echo and reverberant vocals. Bass and drums are withheld. Accumulating repetitions increase sonic intensity. |
+| 0:16 | Main groove | Bass and drums enter. Accumulated organ echoes and vocal reverb disappear. Organ becomes softer. From 0:36, dry bass and drums continue beneath organ figures and selectively processed vocals. |
+| 1:36 | Breakdown | Bass and vocals disappear. Sparse percussion includes dry kick hits and reversed snare hits. At 2:00, melodic organ enters with echo and/or reverb, followed by an organ pad around 2:15 and echoed piano stabs. |
+| 2:20 | Build-up | Bass returns. Reversed snare continues. New organ stabs overlap earlier echoes. A drum fill at 2:31 leads into the next section. |
+| 2:32 | Return of groove | Conventional dry drums, bass and vocals return. Organ and guitar stabs subsequently disappear while piano stabs continue. At 2:55, vocal false starts precede a full verse. The refrain returns at 3:18, followed by vocal improvisation around 3:40. Accented drum phrases and possible bell sounds around 3:52 and 3:58 embellish the continuing groove. |
+| 4:02 | Fade-out begins | Recording fades. |
 | 4:08 | End | |
 
 ## Preliminary interpretation
