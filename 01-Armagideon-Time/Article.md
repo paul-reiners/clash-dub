@@ -1,8 +1,30 @@
+# Working Thesis
+
 “Justice Tonight” and “Kick It Over” transform the musical structure of “Armagideon Time” through mixing and manipulation of the instrumental arrangement.  Musical dropouts have greater structural consequences in "Justice Tonight". The disappearance and eventual restoration of the rhythm section are particularly significant.  In "Kick It Over", changes in instrumentation, processing, and density occur largely against a continuous rhythmic foundation.
 
 # Introduction
 
 # Historical background
+
+## Willie Williams and the “Real Rock” riddim
+
+“Armagideon Time” was a 1979 Jamaican hit for reggae singer
+Willie Williams, produced by Clement “Coxsone” Dodd for his
+Studio One label. The song was based on “Real Rock,” an
+instrumental recorded by Studio One's house band, Sound
+Dimension, in the late 1960s.
+
+The recording exemplifies the Jamaican practice of reusing
+existing instrumental backing tracks as the foundation for
+new recordings. In a 2001 interview with The Village Voice,
+Dodd recalled recognizing the potential of “Real Rock” as
+the basis for a vocal recording.
+
+The Clash initially hoped to travel to Jamaica and use the
+existing rhythm track. In an interview published in the
+March 1980 issue of Trouser Press, Mick Jones expressed
+his disappointment that Studio One had not been receptive
+to the proposal.
 
 # Armagideon Time
 
@@ -13,3 +35,11 @@
 # Comparative analysis
 
 # Conclusion
+
+# References
+
+* [Michael Deibert, “From Kingston to Brooklyn,”
+  The Village Voice, March 6, 2001](https://www.villagevoice.com/from-kingston-to-brooklyn/)
+* [Chris Salewicz, “The Clash Play Revolution Rock,”
+  Trouser Press, March 1980, archived by Black Market Clash](https://www.blackmarketclash.co.uk/Pages/Gigs/The%20Clash/1980-The-Clash-Live/1980%20gigs/80-00-00%2016%20Tons%20UK%20Tour%20Reviews%20-------------------------/assets/articles/1980%2003%20TROUSER%20PRESS%20The%20Clash%20Play%20Revolution%20Rock-NEW-Chris%20Salew%20USTour%20Aklam%2016Tons/The%20Clash%20Play%20Revolution%20Rock-NEW-Chris%20Salew%20USTour%20Aklam%2016Tons.html)
+* [Willie Williams, AllMusic biography](https://www.allmusic.com/artist/willie-williams-mn0002437340)
