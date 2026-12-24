@@ -1,5 +1,20 @@
 # Comparison
 
+## Structural comparison
+
+| Feature | Justice Tonight | Kick It Over |
+|---------|-----------------|--------------|
+| Duration | 4:08 | 4:45.5 |
+| Opening | Reverberant vocals and organ; rhythm section withheld | Bass and reversed drums present immediately |
+| Refrains | Subordinate to the evolving mix | Two distinct refrains in the opening minute |
+| Major structural event | Breakdown at 1:36, followed by return of the groove at 2:32 | Extended dub passage beginning at 2:05 |
+| Ending | Fade-out | Fade-out with distinctive piano-only outro |
+
+The principal structural contrast is that Justice Tonight
+disrupts and subsequently restores the underlying groove,
+whereas Kick It Over sustains its rhythmic foundation
+while varying instrumentation, processing and density.
+
 ## Contemporary reception
 
 A contemporary review of the 12-inch “London Calling” single published under the heading <b>Single of the Week</b>:
