@@ -24,7 +24,7 @@ Links marked "watch" lead to video pages. Film information links identify the ti
     - [X] Episode 1
     - [X] Episode 2
     - [] Episode 3
-    - [] Episode 4: Money In My Pocket
+    - [] Episode 4: Money In My Pocket: Sheila Hilton singing about "wise man and foolish man building on rock and sand and the rain and floods coming down".
 deep-roots-music-by-howard-johnson-uk-1983-6-x-50/).
 - [ ] **Reggae Britannia** (2011) — BBC documentary on reggae's cultural and musical influence in Britain. Especially relevant to the British background of the Clash. [Programme information](https://jis.gov.jm/reggae-series-on-bbc-television/).
 - [ ] **Sound Business** (1981) — Molly Dineen's documentary about London sound systems, featuring Mikey Dread and others. [BFI film information](https://player.bfi.org.uk/rentals/film/watch-sound-business-1981-online).

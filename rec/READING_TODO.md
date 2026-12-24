@@ -18,6 +18,8 @@ Reading is for downtime after the day's analytical listening pass. There is no d
   - Illustrated history, interviews, sound systems, engineers, studios, and discography. Useful for learning about dub's production equipment and practices.
   - [Publisher's catalogue](https://www.edition-olms.com/wp-content/uploads/2020/12/EDITION-OLMS_Vorschau_Catalog.pdf#page=3) · ISBN: 9783283013264.
 
+- [X] **LLoyd Bradley - *Bass Culture: When Reggae Was King***
+
 ## The Clash
 
 - [ ] **Nick Assirati — *The Clash on Track: Every Album, Every Song*** (Sonicbond Publishing, revised and expanded edition).
