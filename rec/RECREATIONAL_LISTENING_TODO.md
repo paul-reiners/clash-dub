@@ -23,7 +23,7 @@ These are especially relevant to the current project. Listen casually to the ori
 - [X] **Burning Spear** — "Slavery Days" → "I and I Survive." [Marcus Garvey / Garvey's Ghost](https://open.spotify.com/album/1KmW4xU1t2AmuABTdczYCk).
 - [X] **Devon Irons / The Upsetters** — "Ketch Vampire" → "Ketch a Dub." Lee Perry production. [Arkology](https://www.allmusic.com/album/arkology-mw0000023949).
 - [X] **The Heptones / The Upsetters** — "Sufferers Time" → "Sufferers Dub." [Arkology](https://www.allmusic.com/album/arkology-mw0000023949).
-- [ ] **The Congos** — "Fisherman" → "Fisherman Dub." Both available on the expanded *Heart of the Congos* 40th-anniversary edition (2017). [VP Records track list](https://vpreggae.com/heart-of-the-congos-the-congos-3lp/).
+- [X] **The Congos** — "Fisherman" → "Fisherman Dub." Both available on the expanded *Heart of the Congos* 40th-anniversary edition (2017). [VP Records track list](https://vpreggae.com/heart-of-the-congos-the-congos-3lp/).
 - [ ] **Bob Marley & the Wailers** — "Jamming (12-inch Version)" → "Jamming (Dub)." [Exodus (Deluxe Edition), 2022](https://www.reggaeville.com/artist-details/bob-marley/releases/release/bob-marley-the-wailers-exodus-deluxe-edition/).
 - [ ] **Linton Kwesi Johnson / Dennis Bovell** — "Bass Culture" → "Cultural Dub." [Bass Culture / LKJ in Dub](https://www.reggaeville.com/artist-details/linton-kwesi-johnson/releases/release/linton-kwesi-johnson-bass-culture-lkj-in-dub/).
 - [ ] **Linton Kwesi Johnson / Dennis Bovell** — "Inglan Is a Bitch" → "Bitch Dub." [Bass Culture / LKJ in Dub](https://www.reggaeville.com/artist-details/linton-kwesi-johnson/releases/release/linton-kwesi-johnson-bass-culture-lkj-in-dub/).
