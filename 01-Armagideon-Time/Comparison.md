@@ -22,3 +22,18 @@ A contemporary review of the 12-inch “London Calling” single published under
 > The first, 'Justice Tonight' is sombre, melancholic even. The second, 'Kick It Over', is almost light-hearted, possibly because of Strummer's half played piano.
 
 The review is reproduced in the Black Market Clash archive. I haven't been able to verify the original publication or the reviewer's name. The archived clipping appears to be dated December 8, 1979.
+
+## Treatment of the rhythm section
+
+In Justice Tonight, the absence and return of the bass
+and conventional drum pattern help define the large-scale
+structure of the mix.
+
+In Kick It Over, the bass provides a more continuous
+rhythmic foundation. Changes in drum processing, including
+reversed drum hits, vary the texture without necessarily
+interrupting the groove.
+
+This difference may contribute to the more sombre character
+of Justice Tonight and the relatively light-hearted
+character of Kick It Over noted in the contemporary review.
