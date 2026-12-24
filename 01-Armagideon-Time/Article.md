@@ -26,6 +26,42 @@ March 1980 issue of Trouser Press, Mick Jones expressed
 his disappointment that Studio One had not been receptive
 to the proposal.
 
+## The Clash's recording and the dub mixes
+
+The Clash recorded their version of “Armagideon Time”
+at Wessex Studios in London in November 1979. It was
+released on December 7, 1979, as the B-side of the
+7-inch “London Calling” single.
+
+The 12-inch edition (CBS 12 8087) contained both songs
+on the A-side, with two dub versions of “Armagideon
+Time,” titled “Justice Tonight” and “Kick It Over,”
+on the B-side.
+
+The Clash produced “Armagideon Time,” with Bill Price
+as chief engineer and Jerry Green as second engineer.
+The production credits for the subsequent compilation
+Black Market Clash attribute the dub mixes to The Clash
+and Bill Price.
+
+An abridged version of the combined dub mixes appeared
+on Black Market Clash, while Super Black Market Clash
+contains the extended version.
+
+# Recordings analyzed
+
+The reference recording for “Armagideon Time” is the
+2013 Sound System remaster.
+
+The reference recording for the two dub mixes is
+[The Clash – Justice Tonight / Kick It Over](https://youtu.be/xyh76HeAGVE)
+on YouTube. The recording was divided into its two
+constituent mixes for analysis.
+
+All timestamps are measured from the beginning of the
+respective recordings, rather than from the beginning
+of the combined dub track.
+
 # Armagideon Time
 
 # Justice Tonight
@@ -43,3 +79,10 @@ to the proposal.
 * [Chris Salewicz, “The Clash Play Revolution Rock,”
   Trouser Press, March 1980, archived by Black Market Clash](https://www.blackmarketclash.co.uk/Pages/Gigs/The%20Clash/1980-The-Clash-Live/1980%20gigs/80-00-00%2016%20Tons%20UK%20Tour%20Reviews%20-------------------------/assets/articles/1980%2003%20TROUSER%20PRESS%20The%20Clash%20Play%20Revolution%20Rock-NEW-Chris%20Salew%20USTour%20Aklam%2016Tons/The%20Clash%20Play%20Revolution%20Rock-NEW-Chris%20Salew%20USTour%20Aklam%2016Tons.html)
 * [Willie Williams, AllMusic biography](https://www.allmusic.com/artist/willie-williams-mn0002437340)
+* [The Clash, official website, “London Calling”](https://www.theclash.com/music/london-calling-2)
+* [Black Market Clash archive, “London Calling” single,
+  December 1979](https://blackmarketclash.co.uk/Pages/Gigs/The%20Clash/1979-The-Clash-Live/1979%20gigs/79-12-07%20London%20Calling%20Single/79-12-07%20London%20Calling%20Single.html)
+* [Punky Gibbon, “London Calling” discography and credits](https://punkygibbon.co.uk/bands/c/clash_london7_1979.html)
+* [Punky Gibbon, Black Market Clash discography and credits](https://punkygibbon.co.uk/bands/c/clash_blackmarket.html)
+* [Qobuz, Super Black Market Clash, track credits](https://www.qobuz.com/dk-en/album/super-black-market-clash-the-clash/0074645319124)
+
