@@ -175,10 +175,15 @@ instrumental texture while the fade-out continues.
 
 ## Remaining uncertainties
 
-* Identify the possible melodica, harmonium or organ in the passage beginning at 0:36.
-* Refine the timestamp at which the wordless vocal ends (by 1:21).
-* Consider whether the return of the guitar lick at 1:31 warrants a separate structural label; the corresponding event at 2:28 is provisionally an arrangement change only.
-* Refine the onset of the fade-out, distinguishing the beginning of attenuation from when the fade becomes apparent to the listener.
-* Investigate the relationship between the missile-like effects and the similar sounds in the Willie Williams recording, without assuming that they are the same sound or sample.
-* Distinguish the original release from the specific edition used to make the WAV; edition not yet verified here.
-* Examine instrumentation and mixing treatments in greater detail during the second listening pass.
+* Confirm the identity of the instrument provisionally
+  identified as a melodica.
+* Determine whether the apparent doubling of guitar and
+  melodica involves two instruments or audio processing.
+* Identify the recurring percussion-like sound.
+* Establish more precisely when the wordless vocals and
+  piano stabs disappear during the post-refrain passage.
+* Distinguish reverb from delay in the piano-only outro.
+* Investigate the relationship between the missile-like
+  effects and similar sounds in the Willie Williams recording.
+* Verify the specific recording edition used to create
+  the WAV file.
