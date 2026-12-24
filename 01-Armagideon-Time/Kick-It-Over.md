@@ -10,9 +10,13 @@ urlcolor: blue
 * Original release: London Calling, UK 12-inch single, CBS 12 8087 (1979; second part of the combined Justice Tonight/Kick It Over dub)
 * Analysis source: KickItOver.wav (the separately split second dub mix)
 * Running time: 4:45.5 (verified WAV duration)
-* Status: First analytical listening pass complete, December 21, 2026; working draft
+* Status: Two analytical listening passes complete; working draft
 
-Times refer to the 4:45.5 WAV file. The section boundaries are based on the first listening pass, informed by preliminary signal analysis. The labels describe changes in the arrangement and mix rather than necessarily changes in harmony or underlying song form.
+Times refer to the 4:45.5 WAV file. The section boundaries
+reflect findings from two analytical listening passes.
+The labels describe structural changes in arrangement
+and mixing rather than changes in harmony or underlying
+song form.
 
 ## Timeline
 
