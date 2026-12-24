@@ -23,7 +23,7 @@ urlcolor: blue
 * [Studio version](https://music.amazon.com/tracks/B00EYPMWH6/?ref=dm_sh_lhRYnkyR3szlxX5a1vEcjntlf)
 * [Studio version video](https://youtu.be/PdRL6qH3YRM?si=8hnxueSDy3ZgMwb2) 
 * [London 79 live video](https://youtu.be/ga4wASz39Fc?si=BI3HQj2MKI-ELx90)
-* [C3/8/1980 - Capitol Theatre live video](https://youtu.be/an07luxpiXY?si=JBosMH-rz4BRxPDD)
+* [3/8/1980 - Capitol Theatre live video](https://youtu.be/an07luxpiXY?si=JBosMH-rz4BRxPDD)
 * [Fan-made video for “Armagideon Time (Live in 1980) from From Here to Eternity”](https://youtu.be/1uXRyFo7yPk?si=5mloH3hYbwn9nG7Y)
 
 ## Timeline

@@ -16,20 +16,17 @@ Times refer to the 4:45.5 WAV file. The section boundaries are based on the firs
 
 ## Timeline
 
-| Start | Section | Observations |
-|-------|---------|--------------|
-| 0:00 | Intro | Opening section; detailed instrumentation and mixing to be examined on a later pass. |
-| 0:24 | Refrain | Refrain begins, marked by a kick drum accent. |
-| 0:36 | Instrumental | The vocals and Jones's guitar lick disappear. The mix becomes noticeably drier. A possible melodica, harmonium or organ part is audible; identification uncertain. |
-| 0:58 | Refrain | Strummer's vocals and Jones's guitar lick return. |
-| 1:09 | Wordless vocals | Strummer sings sustained melodic moans without words. Jones's guitar lick disappears. |
-| 1:21 | Instrumental | Vocals have ended by this point; exact vocal ending not yet established. A drum fill shortly before 1:21 does not itself constitute a structural change. |
-| 1:31 | Instrumental continued | Jones's guitar lick returns. No further significant structural changes before 2:05. |
-| 2:05 | Breakdown | Much of the accompaniment drops out, leaving primarily drums, bass, possible sound effects and Strummer's verse. Jones's guitar lick returns at about 2:28, provisionally an arrangement change within this section rather than a separate structural boundary. |
-| 2:45 | Sound-effects section | Missile-like sound effects begin, with a spoken interjection from Strummer. No further significant structural change identified before the fade. Similar effects are heard in the Willie Williams original. |
-| 4:15 | Fade-out | Fade becomes apparent by about 4:15, possibly earlier. The waveform shows the decrease in level beginning earlier. |
-| 4:25 | Outro | Only the piano with audible delay remains. |
-| 4:45.5 | End | End of WAV file. |
+| Start  | Section               |
+|--------|-----------------------|
+| 0:00   | Intro                 |
+| 0:24   | Refrain 1             |
+| 0:36   | Instrumental          |
+| 0:58   | Refrain 2             |
+| 1:09   | Post-refrain passage  |
+| 2:05   | Extended dub passage  |
+| 4:17   | Fade-out begins       |
+| 4:25   | Piano-only outro      |
+| 4:45.5 | End                   |
 
 ## Preliminary interpretation
 
