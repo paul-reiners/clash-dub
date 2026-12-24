@@ -15,14 +15,6 @@ disrupts and subsequently restores the underlying groove,
 whereas Kick It Over sustains its rhythmic foundation
 while varying instrumentation, processing and density.
 
-## Contemporary reception
-
-A contemporary review of the 12-inch “London Calling” single published under the heading <b>Single of the Week</b>:
-
-> The first, 'Justice Tonight' is sombre, melancholic even. The second, 'Kick It Over', is almost light-hearted, possibly because of Strummer's half played piano.
-
-The review is reproduced in the Black Market Clash archive. I haven't been able to verify the original publication or the reviewer's name. The archived clipping appears to be dated December 8, 1979.
-
 ## Treatment of the rhythm section
 
 In Justice Tonight, the absence and return of the bass
@@ -33,10 +25,6 @@ In Kick It Over, the bass provides a more continuous
 rhythmic foundation. Changes in drum processing, including
 reversed drum hits, vary the texture without necessarily
 interrupting the groove.
-
-This difference may contribute to the more sombre character
-of Justice Tonight and the relatively light-hearted
-character of Kick It Over noted in the contemporary review.
 
 ## Instrumentation and processing
 
@@ -54,3 +42,30 @@ and other processed sounds.
 The distinction is relative rather than absolute.
 Both mixes employ instrumental dropouts, reverb and delay,
 but distribute their emphasis differently.
+
+## Contemporary reception
+
+A contemporary review of the 12-inch “London Calling” single published under the heading <b>Single of the Week</b>:
+
+> The first, 'Justice Tonight' is sombre, melancholic even. The second, 'Kick It Over', is almost light-hearted, possibly because of Strummer's half played piano.
+
+The review is reproduced in the Black Market Clash archive. I haven't been able to verify the original publication or the reviewer's name. The archived clipping appears to be dated December 8, 1979.
+
+## Relationship to contemporary reception
+
+The contemporary review's distinction between the sombre
+character of Justice Tonight and the comparatively
+light-hearted character of Kick It Over is consistent
+with several of our analytical findings.
+
+The extended breakdown and manipulation of sonic space
+in Justice Tonight contrast with the greater rhythmic
+continuity and instrumental interplay of Kick It Over.
+
+The reviewer's reference to Strummer's piano is particularly
+interesting given the prominence of the dry piano stabs
+and the emergence of the piano-only outro.
+
+However, the contrast in mood is not absolute. Kick It Over
+also contains subdued passages, and Justice Tonight
+contains passages of considerable rhythmic activity.
