@@ -86,6 +86,20 @@ codes.update({
     'fade-out': 'F',
 })
 
+colors.update({
+    'post-refrain passage': '#315b91',
+    'extended dub passage': '#226778',
+    'fade-out begins': '#596579',
+    'piano-only outro': '#66534a',
+})
+
+codes.update({
+    'post-refrain passage': 'PR',
+    'extended dub passage': 'D',
+    'fade-out begins': 'F',
+    'piano-only outro': 'Out',
+})
+
 keys=list(dict.fromkeys(k for _,rows in tracks for _,k,_,_ in rows[:-1]))
 for i,k in enumerate(keys):
     codes.setdefault(k,'X'+str(i+1))

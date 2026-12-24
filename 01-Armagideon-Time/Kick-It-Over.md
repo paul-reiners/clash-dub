@@ -20,17 +20,17 @@ song form.
 
 ## Timeline
 
-| Start  | Section               |
-|--------|-----------------------|
-| 0:00   | Intro                 |
-| 0:24   | Refrain 1             |
-| 0:36   | Instrumental          |
-| 0:58   | Refrain 2             |
-| 1:09   | Post-refrain passage  |
-| 2:05   | Extended dub passage  |
-| 4:17   | Fade-out begins       |
-| 4:25   | Piano-only outro      |
-| 4:45.5 | End                   |
+| Start  | Section              | Number |
+|--------|----------------------|--------|
+| 0:00   | Intro                |        |
+| 0:24   | Refrain              | 1      |
+| 0:36   | Instrumental        |        |
+| 0:58   | Refrain              | 2      |
+| 1:09   | Post-refrain passage |        |
+| 2:05   | Extended dub passage |        |
+| 4:17   | Fade-out begins      |        |
+| 4:25   | Piano-only outro     |        |
+| 4:45.5 | End                  |        |
 
 ## Detailed mix analysis
 
@@ -41,7 +41,7 @@ song form.
 | Drums      | Reversed   |
 | Bass       | Dry        |
 | Guitars    | Reverb     |
-| Melodica   | Reverb     |
+| Melodica (tentative identification)   | Reverb     |
 
 The dry bass contrasts with the reverberant guitars and melodica,
 while the reversed drums distinguish the rhythmic texture.
@@ -102,8 +102,7 @@ being identical repetitions.
 ### 1:09–2:05 — Post-refrain passage
 
 Jones's recurring guitar riff disappears at the end of the second
-refrain. The bass and drums remain dry, while Strummer's wordless
-vocals have a little reverb and the melodica has reverb and delay.
+refrain. Initially, the bass and drums remain dry, while Strummer's wordless vocals have a little reverb and the melodica has reverb and delay.
 
 Short guitar gestures may double the melodica. The unidentified
 percussion-like sound recurs. The piano stabs appear to disappear
@@ -143,7 +142,7 @@ rather than separate structural divisions.
 
 ### 4:17–4:25 — Beginning of fade-out
 
-The fade-out becomes apparent at approximately 4:17.
+The fade-out begins at approximately 4:17 and continues through the piano-only outro, which begins at approximately 4:25.
 The instrumental texture continues to thin until only the piano
 remains audible.
 
