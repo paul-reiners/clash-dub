@@ -10,6 +10,8 @@ scripts/timeline_backup.py
 .DS_Store
 LondonCallingSingle.jpeg
 audio/
+Article.html
+Article.pdf
 
 # Byte-compiled / optimized / DLL files
 __pycache__/

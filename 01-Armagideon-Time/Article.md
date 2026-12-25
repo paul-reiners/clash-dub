@@ -1,6 +1,6 @@
 # The Clash in Dub: “Armagideon Time”
 
-*How “Justice Tonight” and “Kick It Over” reshape musical form at the mixing desk*
+*Reshaping musical form at the mixing desk*
 
 ## Introduction
 
@@ -68,6 +68,8 @@ of the combined dub track.
 
 ## “Armagideon Time”
 
+[The Clash — “Armagideon Time”](https://youtu.be/PdRL6qH3YRM?si=A5wuGNxvGHq1ODWl)
+
 The tempo is approximately 84.5 BPM. The groove is based on the “Real Rock” riddim. Prominent organ/keyboard chords, along with the bass and drums, introduce the song. The melodic guitar riff, attributed to Mick Jones by
 music critic Jim Connelly, is absent from Williams’s
 original recording.
@@ -81,7 +83,7 @@ The passage abandons the regular alternation of verses and refrains. Jones’s g
 ### 2:59–3:08
 
 Kosmo Vinyl’s spoken intervention at 2:59 creates a distinct break in the established musical flow. The missile-like sound effect is also audible in one
-dub version of Williams’s original recording. The instrumental texture is temporarily reduced, emphasizing the bass and sparse drumming. The established verse structure returns at 3:08.
+[dub version of Williams’s original recording](https://www.youtube.com/watch?v=6ExEtD5W36c&utm_source=chatgpt.com). The instrumental texture is temporarily reduced, emphasizing the bass and sparse drumming. The established verse structure returns at 3:08.
 
 The original Clash recording already uses changes in instrumental density and drum texture to articulate musical structure.
 
@@ -90,6 +92,8 @@ The original Clash recording already uses changes in instrumental density and dr
 *Figure 1. Structural timeline of The Clash’s “Armagideon Time.”*
 
 ## “Justice Tonight”
+
+[“Justice Tonight / Kick It Over”](https://youtu.be/xyh76HeAGVE?si=GHVrSjgSbzW_AdhT)
 
 The clearest structural events are the rhythm-section entry at 0:16, the removal of the bass and vocals at 1:36, the return of the bass at 2:20, and the restoration of conventional drums and vocals at 2:32. These are changes of texture and mix, not necessarily changes of harmony.
 
