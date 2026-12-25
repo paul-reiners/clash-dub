@@ -64,10 +64,25 @@ of the combined dub track.
 
 # Armagideon Time
 
-The verses and refrains are differentiated instrumentally mainly by Mick Jones's guitar riff.  Mick Jones's guitar riff and a drum accent by Topper Headon mark the start of the refrain.  Simonon's **bass pattern remains unchanged between the verses and refrains**.
+The tempo is approximately 84.5 BPM.  The groove is based on the “Real Rock” riddim, and the prominent organ/keyboard chords, along with the bass and drums, introduce the song.  The melodic guitar riff, attributed to Mick Jones by
+music critic Jim Connelly, is absent from Williams’s
+original recording.  This guitar riff helps delineate the song structure by marking the refrain.  It may have been intended to replace the trombone part in the original.
+
+Mick Jones’s guitar riff and a drum accent by Topper Headon mark the start of the refrain.  Simonon’s bass pattern remains unchanged between the verses and refrains.
 
 ## 1:26–2:32
-The passage abandons the regular alternation of verses and refrains.  Jones's guitar riff assumes a more prominent melodic role while Strummer's vocal delivery becomes freer and more improvisatory.   Simonon's bass pattern continues unchanged, providing musical continuity.
+
+The passage abandons the regular alternation of verses and refrains.  Jones’s guitar riff assumes a more prominent melodic role while Strummer’s vocal delivery becomes freer and more improvisatory.   Simonon’s bass pattern continues unchanged, providing musical continuity.
+
+## 2:59–3:08
+
+Kosmo Vinyl’s spoken intervention at 2:59 creates a distinct break in the established musical flow.  The missile-like sound effect is also audible in one
+dub version of Williams’s original recording.  The instrumental texture is temporarily reduced, emphasizing the bass and sparse drumming.  The established verse structure returns at 3:08.
+
+The original Clash recording already uses changes in instrumental density and drum texture to articulate musical structure.
+![Structural timeline of “Armagideon Time”](../build/01-Armagideon-Time/Armagideon-Time-timeline.png)
+
+*Figure 1. Structural timeline of The Clash's “Armagideon Time.”*
 
 # Justice Tonight
 
@@ -90,4 +105,10 @@ The passage abandons the regular alternation of verses and refrains.  Jones's gu
 * [Punky Gibbon, “London Calling” discography and credits](https://punkygibbon.co.uk/bands/c/clash_london7_1979.html)
 * [Punky Gibbon, Black Market Clash discography and credits](https://punkygibbon.co.uk/bands/c/clash_blackmarket.html)
 * [Qobuz, Super Black Market Clash, track credits](https://www.qobuz.com/dk-en/album/super-black-market-clash-the-clash/0074645319124)
+* [Willie Williams, “Armagideon Time” (dub version)](https://www.youtube.com/watch?v=6ExEtD5W36c), YouTube.
+* [Dave Simpson, “The Clash's 40 greatest songs – ranked!”,
+  The Guardian, January 9, 2020](https://www.theguardian.com/music/2020/jan/09/the-clash-40-greatest-songs-ranked)
+  (entry no. 4, “Armagideon Time”).
+* [Jim Connelly, “Certain Songs #225: The Clash –
+  ‘Armagideon Time’,” Medialoper, June 18, 2015](https://medialoper.com/certain-songs-225-the-clash-armagideon-time/)
 
