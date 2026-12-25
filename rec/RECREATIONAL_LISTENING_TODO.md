@@ -31,7 +31,7 @@ These are especially relevant to the current project. Listen casually to the ori
 
 ## Whole collections for unstructured listening
 
-- [ ] Augustus Pablo & King Tubby — *King Tubbys Meets Rockers Uptown*.
+- [X] Augustus Pablo & King Tubby — *King Tubbys Meets Rockers Uptown*.
 - [ ] Lee "Scratch" Perry — *Arkology* (especially the adjacent vocal/version tracks).
 - [ ] Burning Spear — *Marcus Garvey* and *Garvey's Ghost*.
 - [ ] Linton Kwesi Johnson — *Bass Culture* and *LKJ in Dub*.
