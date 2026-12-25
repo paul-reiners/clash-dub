@@ -64,6 +64,11 @@ of the combined dub track.
 
 # Armagideon Time
 
+The verses and refrains are differentiated instrumentally mainly by Mick Jones's guitar riff.  Mick Jones's guitar riff and a drum accent by Topper Headon mark the start of the refrain.  Simonon's **bass pattern remains unchanged between the verses and refrains**.
+
+## 1:26–2:32
+The passage abandons the regular alternation of verses and refrains.  Jones's guitar riff assumes a more prominent melodic role while Strummer's vocal delivery becomes freer and more improvisatory.   Simonon's bass pattern continues unchanged, providing musical continuity.
+
 # Justice Tonight
 
 # Kick It Over

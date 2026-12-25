@@ -25,7 +25,7 @@ These are especially relevant to the current project. Listen casually to the ori
 - [X] **The Heptones / The Upsetters** — "Sufferers Time" → "Sufferers Dub." [Arkology](https://www.allmusic.com/album/arkology-mw0000023949).
 - [X] **The Congos** — "Fisherman" → "Fisherman Dub." Both available on the expanded *Heart of the Congos* 40th-anniversary edition (2017). [VP Records track list](https://vpreggae.com/heart-of-the-congos-the-congos-3lp/).
 - [X] **Bob Marley & the Wailers** — "Jamming (12-inch Version)" → "Jamming (Dub)." [Exodus (Deluxe Edition), 2022](https://www.reggaeville.com/artist-details/bob-marley/releases/release/bob-marley-the-wailers-exodus-deluxe-edition/).
-- [ ] **Linton Kwesi Johnson / Dennis Bovell** — "Bass Culture" → "Cultural Dub." [Bass Culture / LKJ in Dub](https://www.reggaeville.com/artist-details/linton-kwesi-johnson/releases/release/linton-kwesi-johnson-bass-culture-lkj-in-dub/).
+- [X] **Linton Kwesi Johnson / Dennis Bovell** — "Bass Culture" → "Cultural Dub." [Bass Culture / LKJ in Dub](https://www.reggaeville.com/artist-details/linton-kwesi-johnson/releases/release/linton-kwesi-johnson-bass-culture-lkj-in-dub/).
 - [ ] **Linton Kwesi Johnson / Dennis Bovell** — "Inglan Is a Bitch" → "Bitch Dub." [Bass Culture / LKJ in Dub](https://www.reggaeville.com/artist-details/linton-kwesi-johnson/releases/release/linton-kwesi-johnson-bass-culture-lkj-in-dub/).
 - [ ] **Johnny Osbourne / Roots Radics & Scientist** — "Ice Cream Love" → "Extra Time One." The Greensleeves *Junjo Presents: Wins the World Cup* reissue (2016) includes both vocal and dub recordings. [Pairing explained in Pitchfork's review](https://pitchfork.com/reviews/albums/21810-junjo-presents-wins-the-world-cup).
 
