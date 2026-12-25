@@ -27,7 +27,7 @@ These are especially relevant to the current project. Listen casually to the ori
 - [X] **Bob Marley & the Wailers** — "Jamming (12-inch Version)" → "Jamming (Dub)." [Exodus (Deluxe Edition), 2022](https://www.reggaeville.com/artist-details/bob-marley/releases/release/bob-marley-the-wailers-exodus-deluxe-edition/).
 - [X] **Linton Kwesi Johnson / Dennis Bovell** — "Bass Culture" → "Cultural Dub." [Bass Culture / LKJ in Dub](https://www.reggaeville.com/artist-details/linton-kwesi-johnson/releases/release/linton-kwesi-johnson-bass-culture-lkj-in-dub/).
 - [ ] **Linton Kwesi Johnson / Dennis Bovell** — "Inglan Is a Bitch" → "Bitch Dub." [Bass Culture / LKJ in Dub](https://www.reggaeville.com/artist-details/linton-kwesi-johnson/releases/release/linton-kwesi-johnson-bass-culture-lkj-in-dub/).
-- [ ] **Johnny Osbourne / Roots Radics & Scientist** — "Ice Cream Love" → "Extra Time One." The Greensleeves *Junjo Presents: Wins the World Cup* reissue (2016) includes both vocal and dub recordings. [Pairing explained in Pitchfork's review](https://pitchfork.com/reviews/albums/21810-junjo-presents-wins-the-world-cup).
+- [X] **Johnny Osbourne / Roots Radics & Scientist** — "Ice Cream Love" → "Extra Time One." The Greensleeves *Junjo Presents: Wins the World Cup* reissue (2016) includes both vocal and dub recordings. [Pairing explained in Pitchfork's review](https://pitchfork.com/reviews/albums/21810-junjo-presents-wins-the-world-cup).
 
 ## Whole collections for unstructured listening
 
