@@ -86,6 +86,22 @@ The original Clash recording already uses changes in instrumental density and dr
 
 # Justice Tonight
 
+The clearest structural events are the rhythm-section entry at 0:16, the removal of the bass and vocals at 1:36, the return of the bass at 2:20, and the restoration of conventional drums and vocals at 2:32.  These are changes of texture and mix, not necessarily changes of harmony.
+
+The opening and breakdown illustrate two different uses of echo. In the intro, accumulated repetitions increase density before the groove enters.
+
+## Main groove (0:16–1:36)
+
+The accumulated organ echoes and vocal reverb largely disappear when the bass and drums enter.
+
+## The breakdown (1:36–2:32)
+
+During the breakdown, a reverberant melodic organ part and echoed piano stabs occupy the space left by the disappearance of the bass and vocals.  Immediately before the pickup, organ stabs are superimposed on the echoes of an earlier melodic figure.  Sparse percussion, including reversed snare hits, precedes the gradual reconstruction of the groove, beginning with the return of the bass at 2:20.
+
+## Final section (2:32–4:08)
+
+A drum fill at 2:31 introduces the final section.  Vocal false starts around 2:55 and the return of the refrain at 3:18 occur without fundamentally changing the underlying groove.  The mix progressively removes the organ and guitar accompaniment while retaining the piano stabs. From 2:55 onward, the vocal form and echo effects change against the continuing groove.
+
 # Kick It Over
 
 # Comparative analysis
